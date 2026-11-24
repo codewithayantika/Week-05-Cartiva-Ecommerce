@@ -1,165 +1,62 @@
-# Week-05-Cartiva-Ecommerce
-Premium React E-commerce Website featuring 40+ products, elegant design, product search, shopping cart, wishlist, filters, and responsive shopping experience.
-# CARTIVA – Premium E-commerce Website
+# Cartiva — Premium E-commerce Frontend
 
-**Thoughtful Finds. Beautifully Chosen.**
+Cartiva is a responsive, multi-category e-commerce storefront built with React, Vite and React Router. Its visual identity uses sage, ivory, deep green, antique gold and mocha for a calm premium look.
 
-CARTIVA is a modern and responsive e-commerce frontend website developed using React. It provides a stylish online shopping experience where users can explore products from different categories, view product details, add items to their shopping cart, and save their favourite products to a wishlist.
+## Features
+- Responsive homepage with branded hero, category collections and featured products
+- 20 sample products across fashion, electronics, home & living, beauty, accessories, footwear, grocery, sports, books and toys
+- Shop page with category filters, search, sorting and pagination
+- Product detail pages with quantity selector and add-to-bag action
+- Shopping cart with quantity controls, remove action, subtotal, delivery and total
+- Wishlist with persistent saved products
+- Cart and wishlist saved in browser localStorage
+- Checkout form with delivery details and demo order confirmation
+- Account sign-in / sign-up interface (demo only)
+- Newsletter sign-up interaction (front-end demo)
+- Mobile navigation and responsive layouts
 
-The website features a premium and elegant design with a carefully selected colour palette of sage, ivory, deep green, antique gold, and mocha.
+## Run locally
+You need Node.js installed.
 
-## ✨ Features
+1. Extract the ZIP file.
+2. Open the **Cartiva-Ecommerce-React** folder in VS Code.
+3. Open Terminal → New Terminal.
+4. Run:
 
-- Premium and elegant user interface
-- Responsive design for desktop, mobile, and tablet
-- Multiple product categories
-- 40+ sample products across different categories
-- Product search functionality
-- Category-based product filtering
-- Product sorting options
-- Product details pages
-- Add to cart and remove from cart
-- Increase and decrease product quantities
-- Automatic cart total calculation
-- Wishlist functionality
-- User login and registration interface
-- Dark mode
-- Pagination for product browsing
-- Local storage support for saving cart and wishlist data
-- Checkout demonstration interface
+```bash
+npm.cmd install
+npm.cmd run dev
+```
 
-## 🛍️ Product Categories
+If you use macOS/Linux, use `npm install` and `npm run dev`.
 
-CARTIVA offers products across various categories, including:
+5. Open the local URL shown in the terminal, usually `http://localhost:5173`.
 
-- Fashion
-- Electronics
-- Home & Living
-- Beauty
-- Accessories
-- Footwear
-- Grocery
-- Sports
-- Books
-- Toys
+Keep the terminal running while you use the site.
 
-## 🎨 Design Theme
+## Build for production
+```bash
+npm.cmd run build
+```
 
-CARTIVA follows a premium, minimal, and elegant visual identity.
-
-**Colour palette:**
-- Sage Green
-- Ivory
-- Deep Green
-- Antique Gold
-- Mocha
-
-The design focuses on clean layouts, attractive product displays, elegant typography, and a comfortable shopping experience.
-
-## 💻 Technologies Used
-
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Vite
-- Redux Toolkit
-- React Router
-- React Icons / Lucide React
-- Local Storage
-
-## 📂 Project Structure
-
+## Project structure
 ```text
 Cartiva-Ecommerce-React/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   ├── data/
-│   │   └── products.js
-│   ├── pages/
-│   ├── store/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── styles.css
-│
 ├── index.html
 ├── package.json
 ├── vite.config.js
-└── README.md
+├── README.md
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── styles.css
+    └── data/
+        └── products.js
 ```
 
-## ⚙️ How to Run the Project
-
-Follow these steps to run CARTIVA on your computer.
-
-**Step 1: Clone the repository**
-
-```bash
-git clone https://github.com/YOUR-USERNAME/cartiva-ecommerce.git
-```
-
-**Step 2: Open the project folder**
-
-```bash
-cd cartiva-ecommerce
-```
-
-**Step 3: Install dependencies**
-
-```bash
-npm install
-```
-
-**Step 4: Start the development server**
-
-```bash
-npm run dev
-```
-
-**Step 5: Open the website**
-
-Open the localhost URL displayed in your terminal, usually:
-
-```text
-http://localhost:5173
-```
-
-## 📱 Responsive Design
-
-CARTIVA is designed to provide a smooth browsing experience on:
-
-- Desktop computers
-- Laptops
-- Android smartphones
-- Tablets
-
-## 🚀 Future Improvements
-
-- Real user authentication
-- Online payment gateway integration
-- Backend and database connectivity
-- Real order placement and order tracking
-- Admin dashboard
-- Customer reviews and ratings
-- Product recommendations
-
-## ⚠️ Project Note
-
-CARTIVA is currently a frontend demonstration project. The cart, wishlist, product browsing, and checkout interface are designed for demonstration purposes. Real payments, backend order processing, and production authentication are not yet integrated.
-
-## 👩‍💻 Project Information
-
-**Project Name:** CARTIVA – Premium E-commerce Website
-
-**Project Type:** React Minor Project
-
-**Domain:** Web Development
-
-**Purpose:** To develop a responsive and user-friendly e-commerce frontend using modern React technologies.
-
----
-
-**CARTIVA – Thoughtful Finds. Beautifully Chosen.**
+## Important notes
+- This is a front-end academic project. Checkout creates a local demo confirmation only. It does not connect to a payment gateway, shipping provider, inventory system or real order backend.
+- Sign-in and sign-up are UI demonstrations only; no real authentication or password storage is implemented.
+- Product photos are loaded from Unsplash over the internet. An internet connection is needed to display them.
+- Product names, prices, ratings and review counts are sample content and are not real merchant listings.
+- Before a real public launch, connect a secure backend, payment provider, authentication, inventory, shipping and order management. Add real terms, privacy policy and support contact details.
