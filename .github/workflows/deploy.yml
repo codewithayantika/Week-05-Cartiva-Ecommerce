@@ -1,9 +1,9 @@
-
 name: Deploy Cartiva
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -19,7 +19,10 @@ jobs:
   deploy:
     environment:
       name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,11 +32,14 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: Cartiva-Ecommerce-React/package-lock.json
 
       - name: Install dependencies
+        working-directory: Cartiva-Ecommerce-React
         run: npm ci
 
       - name: Build
+        working-directory: Cartiva-Ecommerce-React
         run: npm run build
 
       - name: Setup Pages
@@ -42,7 +48,8 @@ jobs:
       - name: Upload build
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: Cartiva-Ecommerce-React/dist
 
       - name: Deploy
+        id: deployment
         uses: actions/deploy-pages@v4
